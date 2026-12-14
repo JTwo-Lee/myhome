@@ -1,415 +1,559 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hopeNjoy soft. — Enterprise IT Solution Partner</title>
+  <meta name="description" content="hopeNjoy soft. engineers scalable core infrastructure, cloud-native platforms, enterprise security, AI analytics, and Korea hosting consulting &amp; system implementation." />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
 
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>H&amp;J Soft | Architecting Digital Legacies</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              "colors": {
-                      "on-error-container": "#93000a",
-                      "secondary": "#515f74",
-                      "tertiary-fixed-dim": "#7ad5dd",
-                      "surface-tint": "#296195",
-                      "error": "#ba1a1a",
-                      "on-secondary": "#ffffff",
-                      "on-surface": "#191c1f",
-                      "secondary-container": "#d5e3fc",
-                      "surface-container": "#ededf2",
-                      "on-tertiary": "#ffffff",
-                      "on-secondary-fixed": "#0d1c2e",
-                      "on-error": "#ffffff",
-                      "surface-container-low": "#f3f3f8",
-                      "on-tertiary-fixed": "#002022",
-                      "secondary-fixed-dim": "#b9c7df",
-                      "on-secondary-fixed-variant": "#3a485b",
-                      "primary-fixed": "#d0e4ff",
-                      "inverse-on-surface": "#f0f0f5",
-                      "on-surface-variant": "#42474f",
-                      "on-primary-fixed-variant": "#00497b",
-                      "tertiary-container": "#005055",
-                      "surface": "#f9f9fe",
-                      "outline-variant": "#c1c7d0",
-                      "primary": "#003358",
-                      "inverse-surface": "#2e3034",
-                      "on-tertiary-container": "#69c4cd",
-                      "on-secondary-container": "#57657a",
-                      "on-primary-fixed": "#001d35",
-                      "tertiary-fixed": "#96f1fa",
-                      "on-primary": "#ffffff",
-                      "surface-variant": "#e1e2e7",
-                      "on-primary-container": "#87baf3",
-                      "surface-container-lowest": "#ffffff",
-                      "primary-container": "#004a7c",
-                      "surface-bright": "#f9f9fe",
-                      "error-container": "#ffdad6",
-                      "surface-dim": "#d9dade",
-                      "primary-fixed-dim": "#9ccaff",
-                      "inverse-primary": "#9ccaff",
-                      "outline": "#727780",
-                      "on-tertiary-fixed-variant": "#004f54",
-                      "surface-container-high": "#e7e8ed",
-                      "background": "#f9f9fe",
-                      "on-background": "#191c1f",
-                      "tertiary": "#00373b",
-                      "surface-container-highest": "#e1e2e7",
-                      "secondary-fixed": "#d5e3fc"
-              },
-              "borderRadius": {
-                      "DEFAULT": "0.125rem",
-                      "lg": "0.25rem",
-                      "xl": "0.5rem",
-                      "full": "0.75rem"
-              },
-              "fontFamily": {
-                      "headline": ["Manrope"],
-                      "body": ["Inter"],
-                      "label": ["Inter"]
-              }
-            },
-          },
-        }
-      </script>
-<style>
-        html {
-            scroll-behavior: smooth;
-        }
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .signature-gradient {
-            background: linear-gradient(135deg, #003358 0%, #004a7c 100%);
-        }
-        .glass-nav {
-            background: rgba(249, 249, 254, 0.7);
-            backdrop-filter: blur(24px);
-        }
-        .org-line-v {
-            width: 2px;
-            background: linear-gradient(to bottom, #003358 0%, transparent 100%);
-        }
-        .org-line-v-solid {
-            width: 2px;
-            background: #003358;
-        }
-        .org-line-h {
-            height: 2px;
-            background: #003358;
-        }
-    </style>
-</head><body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-fixed" data-mode="connect">
-<!-- TopNavBar -->
-<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm dark:shadow-none">
-<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto w-full">
-<div class="text-2xl font-black text-sky-900 dark:text-sky-100 tracking-tighter font-headline" style="">
-            H&amp;J Soft
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="hopeNjoy soft. Home">
+        <span class="logo-icon-wrap">
+          <img src="assets/images/logo-icon.png" alt="hopeNjoy soft. Emblem" class="logo-icon" />
+        </span>
+        <img src="assets/images/logo-name.png" alt="hopeNjoy soft." class="logo-wordmark" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="solutions.html" class="nav-link">Solutions</a>
+        <a href="tech.html" class="nav-link">Technology</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" aria-label="Language Switcher">
+          <a href="index.html" class="active">EN</a>
+          <a href="ko/index.html">KR</a>
         </div>
-<div class="hidden md:flex items-center gap-8">
-<a class="text-sky-600 dark:text-sky-300 border-b-2 border-sky-600 dark:border-sky-300 pb-1 font-manrope tracking-tight font-semibold transition-all duration-300 ease-in-out hover:opacity-80 active:scale-95" href="#" style="">Home</a>
-<a class="text-slate-600 dark:text-slate-400 hover:text-sky-900 dark:hover:text-sky-100 font-manrope tracking-tight font-semibold transition-all duration-300 ease-in-out hover:opacity-80 active:scale-95" href="#team" style="">Team</a>
-<a class="text-slate-600 dark:text-slate-400 hover:text-sky-900 dark:hover:text-sky-100 font-manrope tracking-tight font-semibold transition-all duration-300 ease-in-out hover:opacity-80 active:scale-95" href="#" style="">Business</a>
-<a class="text-slate-600 dark:text-slate-400 hover:text-sky-900 dark:hover:text-sky-100 font-manrope tracking-tight font-semibold transition-all duration-300 ease-in-out hover:opacity-80 active:scale-95" href="#contact" style="">Contact Us</a>
-</div>
-<button class="signature-gradient text-on-primary px-6 py-2.5 rounded-lg font-headline font-bold text-sm tracking-wide transition-all duration-300 ease-in-out hover:opacity-90 active:scale-95" style="">
-            Get Started
+        <a href="contact.html" class="btn btn-primary btn-sm">Contact Us</a>
+        <button id="menuToggle" class="menu-toggle" aria-label="Open Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
         </button>
-</div>
-</nav>
-<main class="pt-24">
-<!-- Hero Section -->
-<section class="relative min-h-[870px] flex items-center px-8 overflow-hidden">
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-7 z-10">
-<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-widest mb-6" style="">ESTABLISHED 2024</span>
-<h1 class="text-display-lg text-[4.5rem] font-headline font-extrabold text-primary leading-[1.05] tracking-[-0.03em] mb-8" style="">
-                    Architecting <br/><span class="text-surface-tint" style="">Digital Legacies</span>
-</h1>
-<p class="text-body-lg text-on-surface-variant max-w-xl text-lg leading-relaxed mb-10" style="">
-                    We don't just write code; we engineer structural foundations for the future of global enterprise. High-precision software tailored for architectural excellence.
-                </p>
-<div class="flex gap-4">
-<button class="signature-gradient text-on-primary px-10 py-4 rounded-lg font-headline font-extrabold tracking-tight hover:opacity-90 transition-all shadow-lg shadow-primary/20" style="">
-                        Build Your Vision
-                    </button>
-<button class="bg-surface-container-low text-primary px-10 py-4 rounded-lg font-headline font-bold border border-outline-variant/20 hover:bg-surface-container-high transition-all" style="">
-                        View Methodology
-                    </button>
-</div>
-</div>
-<div class="lg:col-span-5 relative">
-<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl relative">
-<img class="w-full h-full object-cover" data-alt="Close-up of clean programming code on a monitor with soft blue ambient lighting reflecting on glass surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4cYVW6VbLAv9Gxh8nDVdz0XPspCkNrft_V1sDigM1NDmQQ2q-GOXhWqb68Osp34b_t6q6XjbBMfQpPzj8n9oBwQt9YWrxUaiKCPsWGGB3VG1xaPg0t9Z5GuhzFxZtR-UPn1swDizthyUR4ID8CNIkQzX-PPZNYWjUcY5O9EAKP5LbvJv7vCGjkFrRhe_mSD5cGgnnxCtKzss4UxsHza9M3VX6Th0zaNVmcddW7VtEYQeTH-vndF-fQpG0xOX3R24CL0akOc8wdpU" style=""/>
-<div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
-</div>
-<!-- Decorative Element -->
-<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-tertiary-container/10 rounded-full blur-3xl"></div>
-</div>
-</div>
-</section>
-<!-- Business Expertise - Bento Grid -->
-<section class="py-32 bg-surface-container-low">
-<div class="max-w-7xl mx-auto px-8">
-<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
-<div class="max-w-2xl">
-<h2 class="text-4xl font-headline font-extrabold text-primary mb-6 tracking-tight" style="">Our Technical Ecosystem</h2>
-<p class="text-on-surface-variant text-lg" style="">Specialized business units dedicated to solving the most complex challenges in modern computation and scalable systems.</p>
-</div>
-<div class="flex items-center gap-2 text-on-tertiary-fixed-variant font-bold tracking-tight">
-<span class="" style="">EXPLORE SERVICES</span>
-<span class="material-symbols-outlined" style="">arrow_right_alt</span>
-</div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-<!-- Large Card -->
-<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest rounded-xl p-10 flex flex-col justify-between shadow-sm border border-outline-variant/10 hover:shadow-md transition-shadow">
-<div>
-<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="architecture" style="">architecture</span>
-<h3 class="text-2xl font-headline font-bold text-primary mb-4" style="">Core Infrastructure</h3>
-<p class="text-on-surface-variant leading-relaxed mb-8" style="">Building the backbone of enterprise applications with modular, scalable, and resilient architectural patterns.</p>
-</div>
-<div class="flex flex-wrap gap-2">
-<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container text-xs font-bold rounded-md" style="">SCALABILITY</span>
-<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container text-xs font-bold rounded-md" style="">RESILIENCE</span>
-</div>
-</div>
-<!-- Medium Card -->
-<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-8 shadow-sm border border-outline-variant/10 hover:shadow-md transition-shadow flex items-center gap-8">
-<div class="flex-1">
-<h3 class="text-xl font-headline font-bold text-primary mb-2" style="">Cloud Strategy</h3>
-<p class="text-on-surface-variant text-sm" style="">Optimizing deployment flows and multi-cloud environments.</p>
-</div>
-<div class="w-24 h-24 bg-secondary-container rounded-lg flex items-center justify-center">
-<span class="material-symbols-outlined text-3xl text-on-secondary-container" data-icon="cloud_done" style="">cloud_done</span>
-</div>
-</div>
-<!-- Small Card 1 -->
-<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm border border-outline-variant/10 hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary mb-4" data-icon="security" style="">security</span>
-<h3 class="font-headline font-bold text-primary mb-2" style="">Security</h3>
-<p class="text-on-surface-variant text-sm" style="">End-to-end encryption and audit protocols.</p>
-</div>
-<!-- Small Card 2 -->
-<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm border border-outline-variant/10 hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary mb-4" data-icon="insights" style="">insights</span>
-<h3 class="font-headline font-bold text-primary mb-2" style="">Analytics</h3>
-<p class="text-on-surface-variant text-sm" style="">Data processing and predictive modeling.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Organization Chart Section -->
-<section class="py-32 bg-surface border-b border-outline-variant/10" id="team">
-<div class="max-w-7xl mx-auto px-8">
-<div class="text-center mb-16">
-<h2 class="text-4xl font-headline font-extrabold text-primary mb-4 tracking-tight" style="">Our Structure</h2>
-<p class="text-on-surface-variant text-lg" style="">Organized for technical excellence and enterprise reliability.</p>
-</div>
-<div class="relative">
-<!-- Hierarchy Container -->
-<div class="flex flex-col items-center">
-<!-- Root Level -->
-<div class="z-10 mb-8">
-<div class="signature-gradient px-12 py-6 rounded-xl shadow-lg border border-primary/20 text-center min-w-[280px]">
-<h3 class="font-headline font-extrabold text-on-primary text-2xl tracking-tight" style="">Executive Board</h3>
-<p class="text-on-primary/70 text-sm mt-1" style="">Strategic Leadership</p>
-</div>
-</div>
-<!-- Connectors from Root -->
-<div class="hidden md:flex flex-col items-center w-full mb-8">
-<div class="org-line-v-solid h-8"></div>
-<div class="org-line-h w-2/3"></div>
-<div class="flex justify-between w-2/3">
-<div class="org-line-v-solid h-8"></div>
-<div class="org-line-v-solid h-8"></div>
-<div class="org-line-v-solid h-8"></div>
-</div>
-</div>
-<!-- Divisions Grid -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
-<!-- R&D Division -->
-<div class="flex flex-col items-center">
-<div class="w-full signature-gradient p-5 rounded-xl shadow-md border border-primary/20 text-center mb-6">
-<h3 class="font-headline font-extrabold text-on-primary text-lg tracking-tight" style="">R&amp;D</h3>
-</div>
-<div class="w-full space-y-4">
-<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/20 flex items-center gap-4 group hover:border-primary/40 transition-colors">
-<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="">science</span>
-<span class="font-bold text-primary text-sm" style="">AI Innovation Lab</span>
-</div>
-<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/20 flex items-center gap-4 group hover:border-primary/40 transition-colors">
-<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="">memory</span>
-<span class="font-bold text-primary text-sm" style="">Core Tech Research</span>
-</div>
-</div>
-</div>
-<!-- Architect Division -->
-<div class="flex flex-col items-center">
-<div class="w-full signature-gradient p-5 rounded-xl shadow-md border border-primary/20 text-center mb-6">
-<h3 class="font-headline font-extrabold text-on-primary text-lg tracking-tight" style="">Architect</h3>
-</div>
-<div class="w-full space-y-4">
-<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/20 flex items-center gap-4 group hover:border-primary/40 transition-colors">
-<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="">schema</span>
-<span class="font-bold text-primary text-sm" style="">System Design Group</span>
-</div>
-<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/20 flex items-center gap-4 group hover:border-primary/40 transition-colors">
-<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="">cloud</span>
-<span class="font-bold text-primary text-sm" style="">Cloud Infra Unit</span>
-</div>
-</div>
-</div>
-<!-- SI/SM Division -->
-<div class="flex flex-col items-center">
-<div class="w-full signature-gradient p-5 rounded-xl shadow-md border border-primary/20 text-center mb-6">
-<h3 class="font-headline font-extrabold text-on-primary text-lg tracking-tight" style="">SI/SM</h3>
-</div>
-<div class="w-full space-y-4">
-<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/20 flex items-center gap-4 group hover:border-primary/40 transition-colors">
-<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="">hub</span>
-<span class="font-bold text-primary text-sm" style="">Solution Integration Team</span>
-</div>
-<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant/20 flex items-center gap-4 group hover:border-primary/40 transition-colors">
-<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="">support_agent</span>
-<span class="font-bold text-primary text-sm" style="">Enterprise Support</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- CTA Section -->
-<section class="py-24 bg-primary relative overflow-hidden">
-<div class="absolute inset-0 opacity-10">
-<div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
-</div>
-<div class="max-w-7xl mx-auto px-8 text-center relative z-10">
-<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-primary mb-8 tracking-tight" style="">Ready to Engineer Your Future?</h2>
-<p class="text-on-primary-container text-xl mb-12 max-w-2xl mx-auto" style="">Join the ranks of global enterprises built on our architectural excellence. Let's start building today.</p>
-<div class="flex flex-col md:flex-row justify-center gap-6">
-<button class="bg-surface text-primary px-10 py-4 rounded-lg font-headline font-extrabold tracking-tight hover:bg-surface-variant transition-all shadow-xl" style="">
-                    Schedule Discovery Call
-                </button>
-<button class="border-2 border-on-primary text-on-primary px-10 py-4 rounded-lg font-headline font-bold hover:bg-on-primary/10 transition-all" style="">
-                    Technical Specifications
-                </button>
-</div>
-</div>
-</section>
-<!-- Team & Methodology -->
-<section class="py-32 bg-surface-container-low">
-<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
-<div class="order-2 lg:order-1 relative">
-<div class="grid grid-cols-2 gap-4">
-<div class="aspect-square rounded-xl overflow-hidden shadow-lg">
-<img class="w-full h-full object-cover" data-alt="Professional team collaborating in a modern office with sleek minimalist furniture and glass walls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcD4KpjOvENmeDwCIYiOE7jNUyT9fMTiflS_3fBPD7GMurXRWfrIWWq0Hh-cDdH1KZIbO1_plmTU4GLYzUrtXGX6K0nqBsu_oApFFU_z6QJoVOyCD7HMO4pqqAe7OLbmNAONiFIW6i3-d18peUNvbhF3jrKzI64QKAxa2E0M4KzfxszfA92fsDNWmKagE8F1K674EtKU5wKYiiARtyKqohhCCueqc2_F48hbrIu93jTH9lqQOhgb3bnj_9LW5MlH65Uj2n9wwZcP4" style=""/>
-</div>
-<div class="aspect-square rounded-xl overflow-hidden shadow-lg mt-8">
-<img class="w-full h-full object-cover" data-alt="Diverse software engineering experts discussing architecture on a large whiteboard in a sunlit studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6XTGwVPLfD1Nv-BirElpP1JicydeOLjA_7LMsHVd0Sip847LCA9f38P-T_ntwlaPBl0fW2U3_vdHl4XvLTwxraR5-6TNgcz7bPYb43a9Kd70cXb6r8AnEWDb6FIHefXEMQHHhWn6_4qCLGr7FYsz0tB1KOhFKu171KIJwfQLjk0YqNaZrMUvjSYSjZ6GSe1WzlLnOQz_QjGHOmYnM9QLBYdDogdfGamqJqldkjG1KNwvjW2JkHod3cBmt6dyfcsxLNhNAni6zVOk" style=""/>
-</div>
-</div>
-<div class="absolute -top-6 -right-6 w-32 h-32 border-t-4 border-r-4 border-primary/10 rounded-tr-3xl"></div>
-</div>
-<div class="order-1 lg:order-2">
-<h2 class="text-4xl font-headline font-extrabold text-primary mb-8 tracking-tight" style="">The Minds Behind <br/>The Machine</h2>
-<p class="text-on-surface-variant text-lg leading-relaxed mb-8" style="">
-                    Our team is composed of senior architects and domain experts who have built systems for Fortune 500 giants and disruptive startups alike. We believe in the power of shared intelligence and rigorous peer review.
-                </p>
-<ul class="space-y-6">
-<li class="flex items-start gap-4" style="">
-<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="">check_circle</span>
-<div>
-<h4 class="font-bold text-primary" style="">Senior-Only Talent</h4>
-</div></li></ul></div></div></section>
-<!-- Contact Us Section -->
-<section class="py-32 bg-surface" id="contact">
-<div class="max-w-7xl mx-auto px-8">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
-<div>
-<h2 class="text-4xl font-headline font-extrabold text-primary mb-6 tracking-tight" style="">Contact Us</h2>
-<p class="text-on-surface-variant text-lg mb-10" style="">Our consultants are ready to discuss your architectural needs across any global timezone.</p>
-<div class="space-y-8 mb-12">
-<div class="flex items-start gap-4">
-<div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center flex-shrink-0">
-<span class="material-symbols-outlined text-primary" style="">location_on</span>
-</div>
-<div>
-<h4 class="font-bold text-primary mb-1" style="">Global Headquarters</h4>
-<p class="text-on-surface-variant" style="">COEX Convention Center Area, Gangnam-gu<br/>Seoul, Republic of Korea</p>
-</div>
-</div>
-<div class="flex items-start gap-4">
-<div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center flex-shrink-0">
-<span class="material-symbols-outlined text-primary" style="">mail</span>
-</div>
-<div>
-<h4 class="font-bold text-primary mb-1" style="">Direct Inquiries</h4>
-<p class="text-on-surface-variant" style="">solutions@hjsoft.io<br/>tech-consult@hjsoft.io</p>
-</div>
-</div>
-</div>
-<form class="space-y-4">
-<div class="grid grid-cols-2 gap-4">
-<input class="w-full bg-surface-container-low border-outline-variant/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="Name" type="text"/>
-<input class="w-full bg-surface-container-low border-outline-variant/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="Company" type="text"/>
-</div>
-<input class="w-full bg-surface-container-low border-outline-variant/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="Professional Email" type="email"/>
-<textarea class="w-full bg-surface-container-low border-outline-variant/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary/20 outline-none transition-all h-32" placeholder="Project Description"></textarea>
-<button class="signature-gradient text-on-primary w-full py-4 rounded-lg font-headline font-bold tracking-wide shadow-lg shadow-primary/20 hover:opacity-90 transition-all" style="">
-                        Send Brief
-                    </button>
-</form>
-</div>
-<div class="flex items-center justify-center">
-<div class="relative w-full h-full min-h-[500px] rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/10"><img alt="Map of H&amp;J Soft headquarters at COEX, Seoul" class="w-full h-full object-cover" src="./screen.png"/><div class="absolute inset-0 bg-primary/5 pointer-events-none"></div><div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none"><div class="relative z-10 flex flex-col items-center"><div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-2xl animate-pulse"><span class="material-symbols-outlined text-on-primary text-3xl">location_on</span></div><div class="mt-4 bg-surface px-4 py-2 rounded-lg shadow-xl border border-outline-variant/20 font-bold text-primary">H&amp;J Soft @ COEX</div></div></div></div>
-</div>
-</div>
-</div>
-</section>
-</main>
-<!-- Footer Section -->
-<footer class="bg-surface border-t border-outline-variant/10 py-16">
-<div class="max-w-7xl mx-auto px-8">
-<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 mb-12">
-<div>
-<div class="text-3xl font-black text-primary tracking-tighter font-headline mb-4" style="">
-                    H&amp;J Soft
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer">
+    <div class="mobile-nav-list">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="solutions.html" class="nav-link">Solutions</a>
+      <a href="tech.html" class="nav-link">Technology</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+    </div>
+    <a href="contact.html" class="btn btn-primary" style="width: 100%;">Start a Project</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="badge-pill">ENTERPRISE IT</span>
+            <span>Architecting Digital Legacies</span>
+          </div>
+          <h1 class="hero-title">
+            Engineering <span class="gradient-text">Resilient Systems</span><br />
+            for Tomorrow's Enterprise
+          </h1>
+          <p class="hero-desc">
+            <strong>hopeNjoy soft.</strong> goes beyond standard software delivery — we architect scalable core infrastructure,
+            multi-cloud platforms, enterprise security, AI analytics, and turnkey Korea hosting &amp; system implementations.
+          </p>
+          <div class="hero-cta">
+            <a href="solutions.html" class="btn btn-primary">
+              Explore Solutions
+              <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="about.html" class="btn btn-secondary">About Us</a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Enterprise SI · SM Experts</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Cloud-Native &amp; K8s MSA</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Korea Hosting &amp; System Build</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="hero-visual">
+          <div class="arch-card">
+            <div class="arch-card-top">
+              <div class="arch-brand-mini">
+                <img src="assets/images/logo-name.png" alt="hopeNjoy soft." />
+              </div>
+              <span class="status-pill">SYSTEM ARCHITECTURE</span>
+            </div>
+
+            <div class="arch-center-stage">
+              <div class="arch-app-tile">
+                <img src="assets/images/logo-icon.png" alt="hopeNjoy soft. CI Symbol" />
+              </div>
+              <div class="arch-center-text">
+                <div class="label">Unified Tech Ecosystem</div>
+                <h3>Enterprise Core Backbone</h3>
+                <p>Modular design and zero-downtime operations engineered for long-term scalability.</p>
+              </div>
+            </div>
+
+            <div class="arch-pillars">
+              <a href="solutions.html#infrastructure" class="arch-pillar">
+                <div class="arch-pillar-head">
+                  <span class="arch-pillar-name">Core Infrastructure</span>
+                  <span class="arch-pillar-tag">SI · SM</span>
                 </div>
-<p class="text-on-surface-variant max-w-sm" style="">
-                    Architecting digital legacies through high-precision engineering and enterprise-grade software solutions since 2024.
-                </p>
-</div>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-8 md:gap-16">
-<div class="flex flex-col gap-4">
-<h5 class="font-bold text-primary" style="">Legal</h5>
-<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#" style="">Privacy Policy</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#" style="">Terms of Service</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#" style="">Cookie Policy</a>
-</div>
-<div class="flex flex-col gap-4">
-<h5 class="font-bold text-primary" style="">Company</h5>
-<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#" style="">Global Offices</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#team" style="">Our Team</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="#contact" style="">Contact</a>
-</div>
-</div>
-</div>
-<div class="pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
-<p class="text-on-surface-variant text-sm" style="">
-                © 2024 H&amp;J Soft. All rights reserved. Architecting the future, one line at a time.
+                <p>Scalable enterprise application backbones &amp; integration</p>
+              </a>
+              <a href="solutions.html#cloud" class="arch-pillar">
+                <div class="arch-pillar-head">
+                  <span class="arch-pillar-name">Cloud Strategy</span>
+                  <span class="arch-pillar-tag mint">Multi-Cloud</span>
+                </div>
+                <p>Kubernetes, CI/CD pipelines &amp; cloud optimization</p>
+              </a>
+              <a href="solutions.html#security" class="arch-pillar">
+                <div class="arch-pillar-head">
+                  <span class="arch-pillar-name">Enterprise Security</span>
+                  <span class="arch-pillar-tag coral">Zero-Trust</span>
+                </div>
+                <p>End-to-end encryption &amp; audit-ready compliance</p>
+              </a>
+              <a href="solutions.html#hosting" class="arch-pillar">
+                <div class="arch-pillar-head">
+                  <span class="arch-pillar-name">Korea Hosting</span>
+                  <span class="arch-pillar-tag">Consulting</span>
+                </div>
+                <p>Domestic cloud/IDC consulting &amp; turnkey system build</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="float-metric">
+            <div class="float-metric-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <strong>99.99%</strong>
+              <span>High-Availability Architecture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics Strip -->
+    <section class="metrics-strip">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="metric-value">20+ Yrs</div>
+            <div class="metric-label">Enterprise Engineering Track Record</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">30+</div>
+            <div class="metric-label">Major Enterprise &amp; Public Projects</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">AA · DA · CA</div>
+            <div class="metric-label">Application · Data · Cloud Architecture</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">5 Core</div>
+            <div class="metric-label">Infra · Cloud · Security · AI · Hosting</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Solutions Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><span class="spark-dot"></span>Core Solutions</span>
+          <h2 class="section-title">5 Core IT Solutions Built for Scale</h2>
+          <p class="section-desc">
+            From consulting and architecture design to Korea hosting setup, implementation, and operations, we deliver end-to-end technology leadership.
+          </p>
+        </div>
+
+        <div class="grid-5">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+              </svg>
+            </div>
+            <div class="card-eyebrow">01 · Infrastructure</div>
+            <h3 class="card-title">Core Infra &amp; SI/SM</h3>
+            <p class="card-desc">
+              Modular, resilient enterprise application backbones with seamless system integration and SLA operations.
             </p>
-<div class="flex gap-6">
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#" style=""><span class="material-symbols-outlined text-xl" style="">language</span></a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#" style=""><span class="material-symbols-outlined text-xl" style="">account_tree</span></a>
-<a class="text-on-surface-variant hover:text-primary transition-colors" href="#" style=""><span class="material-symbols-outlined text-xl" style="">hub</span></a>
-</div>
-</div>
-</div>
-</footer>
-</body></html>
+            <a href="solutions.html#infrastructure" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon mint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <div class="card-eyebrow">02 · Cloud</div>
+            <h3 class="card-title">Cloud &amp; DevOps</h3>
+            <p class="card-desc">
+              Multi-cloud migration, Kubernetes orchestration, and automated GitOps CI/CD deployment workflows.
+            </p>
+            <a href="solutions.html#cloud" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon coral">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <div class="card-eyebrow">03 · Security</div>
+            <h3 class="card-title">Enterprise Security</h3>
+            <p class="card-desc">
+              End-to-end encryption, Zero-Trust access control, and immutable audit protocols protecting core assets.
+            </p>
+            <a href="solutions.html#security" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon navy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <div class="card-eyebrow">04 · AI &amp; Data</div>
+            <h3 class="card-title">AI &amp; Analytics</h3>
+            <p class="card-desc">
+              High-throughput data pipelines, predictive modeling, and enterprise RAG/AI workflow integration.
+            </p>
+            <a href="solutions.html#analytics" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon mint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <div class="card-eyebrow">05 · Hosting &amp; Web</div>
+            <h3 class="card-title">Korea Hosting &amp; Custom Web</h3>
+            <p class="card-desc">
+              Cafe24, Gabia, NCP &amp; AWS Seoul hosting consulting plus custom websites for individuals, SMBs, and enterprises.
+            </p>
+            <a href="solutions.html#hosting" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why hopeNjoy soft. -->
+    <section class="section bg-navy">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><span class="spark-dot"></span>Why hopeNjoy soft.</span>
+          <h2 class="section-title">Engineering Principles Built to Last</h2>
+          <p class="section-desc">
+            We design structural foundations that remain maintainable, secure, and extensible for years to come.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card-dark reveal">
+            <div class="card-icon" style="background: rgba(19, 102, 240, 0.2); color: #6EA8FF;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="card-title">Architecture-First Design</h3>
+            <p class="card-desc">
+              Our System Design Group crafts loosely coupled, high-availability architectures aligned with your domain from day one.
+            </p>
+          </div>
+
+          <div class="card-dark reveal">
+            <div class="card-icon" style="background: rgba(0, 196, 167, 0.18); color: #4BE3CA;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="card-title">Disciplined Agile Execution</h3>
+            <p class="card-desc">
+              Automated QA pipelines, clear milestones, and transparent engineering reviews keep delivery predictable.
+            </p>
+          </div>
+
+          <div class="card-dark reveal">
+            <div class="card-icon" style="background: rgba(242, 84, 59, 0.2); color: #FF8E7A;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Long-Term Partnership</h3>
+            <p class="card-desc">
+              Beyond launch, our Enterprise Support unit ensures continuous monitoring, security patching, and evolution.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Preview -->
+    <section class="section bg-subtle">
+      <div class="container">
+        <div class="section-header reveal" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; max-width: 100%; gap: 20px;">
+          <div style="max-width: 640px;">
+            <span class="eyebrow"><span class="spark-dot"></span>Featured Works</span>
+            <h2 class="section-title">Proven Across Leading Enterprises</h2>
+            <p class="section-desc">Explore key engineering engagements delivered for Samsung, Hyundai Motor, Good Choice (Yeogi), Lotte ON, and more.</p>
+          </div>
+          <a href="projects.html" class="btn btn-secondary">
+            View Full Track Record
+            <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="grid-3">
+          <!-- E-Mart (Commented Out)
+          <article class="project-card reveal">
+            <div class="project-banner blue">
+              <div class="project-meta">
+                <span class="client-logo-badge" aria-label="E-Mart">
+                  <svg viewBox="0 0 88 22" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="9" cy="11" r="6" fill="#FFB81C"/>
+                    <text x="19" y="16" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="14" fill="#1F2937" letter-spacing="-0.4">emart</text>
+                  </svg>
+                </span>
+                <span class="project-role-badge">Dev / DA</span>
+              </div>
+              <h3>E-Mart Renewal 21.0</h3>
+            </div>
+            <div class="project-body">
+              <p>Large-scale AWS DMS &amp; Glue data migration and cloud data pipeline</p>
+              <div class="tag-list">
+                <span class="tag blue">AWS DMS</span>
+                <span class="tag blue">AWS Glue</span>
+                <span class="tag">Data Pipeline</span>
+              </div>
+            </div>
+          </article>
+          -->
+
+          <article class="project-card reveal">
+            <div class="project-banner mint">
+              <div class="project-meta">
+                <span class="client-logo-badge" aria-label="Yeogi">
+                  <svg viewBox="0 0 86 22" xmlns="http://www.w3.org/2000/svg">
+                    <text x="2" y="16" font-family="'Pretendard Variable', sans-serif" font-weight="800" font-size="14.5" fill="#F7323F" letter-spacing="-0.6">여기어때.</text>
+                  </svg>
+                </span>
+                <span class="project-role-badge">Dev / AA</span>
+              </div>
+              <h3>XXX Service Platform Renewal</h3>
+            </div>
+            <div class="project-body">
+              <p>Cloud web architecture upgrade &amp; automated CI/CD pipeline</p>
+              <div class="tag-list">
+                <span class="tag mint">Spring Boot</span>
+                <span class="tag">AWS</span>
+                <span class="tag">CI/CD</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-banner blue">
+              <div class="project-meta">
+                <span class="client-logo-badge" aria-label="Samsung Electronics">
+                  <svg viewBox="0 0 92 22" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="0" y="2" width="92" height="18" rx="9" fill="#1428A0"/>
+                    <text x="46" y="14.5" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="10.5" fill="#FFFFFF" letter-spacing="1.2">SAMSUNG</text>
+                  </svg>
+                </span>
+                <span class="project-role-badge">Design / Dev / Ops</span>
+              </div>
+              <h3>XXX Global Messaging G/W</h3>
+            </div>
+            <div class="project-body">
+              <p>High-throughput messaging gateway architecture &amp; operations</p>
+              <div class="tag-list">
+                <span class="tag blue">Messaging G/W</span>
+                <span class="tag">High Availability</span>
+                <span class="tag">Operations</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-banner">
+              <div class="project-meta">
+                <span class="client-logo-badge" aria-label="Samsung &amp; Hyundai">
+                  <svg viewBox="0 0 132 22" xmlns="http://www.w3.org/2000/svg">
+                    <text x="2" y="15.5" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#1428A0" letter-spacing="0.4">SAMSUNG</text>
+                    <text x="66" y="15" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="11" fill="#94A3B8">·</text>
+                    <text x="73" y="15.5" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" fill="#002C5F" letter-spacing="0.4">HYUNDAI</text>
+                  </svg>
+                </span>
+                <span class="project-role-badge">AA / Core</span>
+              </div>
+              <h3>XXX Cloud · K8s MSA Systems</h3>
+            </div>
+            <div class="project-body">
+              <p>Enterprise cloud modernization, MSA design &amp; platform ops</p>
+              <div class="tag-list">
+                <span class="tag blue">Kubernetes MSA</span>
+                <span class="tag">Kafka</span>
+                <span class="tag">ELK / CI·CD</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Ready to Build with hopeNjoy soft.?</h2>
+          <p>
+            From enterprise system builds and cloud modernization to Korea hosting consulting,
+            our architects and engineers are ready to help.
+          </p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-mint">
+              Start a Conversation
+              <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="tech.html" class="btn btn-ghost-light">View Tech Stack</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">
+            <span class="logo-icon-wrap">
+              <img src="assets/images/logo-icon.png" alt="hopeNjoy soft. Symbol" />
+            </span>
+            <img src="assets/images/logo-name-white.png" alt="hopeNjoy soft." class="logo-wordmark" />
+          </a>
+          <p class="footer-desc">
+            Architecting Digital Legacies.<br />
+            Connecting Hope and Joy through reliable enterprise software engineering.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#ci">Brand Identity (CI)</a></li>
+            <li><a href="about.html#organization">Organization</a></li>
+            <!-- <li><a href="contact.html">Location</a></li> -->
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Solutions &amp; Tech</h4>
+          <ul>
+            <li><a href="solutions.html#infrastructure">Core Infra &amp; SI/SM</a></li>
+            <li><a href="solutions.html#cloud">Cloud Strategy</a></li>
+            <li><a href="solutions.html#security">Enterprise Security</a></li>
+            <li><a href="solutions.html#analytics">AI &amp; Analytics</a></li>
+            <li><a href="solutions.html#hosting">Korea Hosting Consulting</a></li>
+            <li><a href="tech.html">Technology Stack</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <!-- <li>Yeongdong-daero, Gangnam-gu, Seoul</li> -->
+            <li><a href="mailto:contact@hopenjoysoft.kro.kr">contact@hopenjoysoft.kro.kr</a></li>
+            <li><a href="projects.html">Project Track Record</a></li>
+            <li><a href="contact.html">Project Inquiry</a></li>
+            <li><a href="ko/index.html">한국어 사이트 (Korean)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2024–2026 hopeNjoy soft. (H&amp;J Soft). All rights reserved.</span>
+        <span>Architecting Digital Legacies</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
