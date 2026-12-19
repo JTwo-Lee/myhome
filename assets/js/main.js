@@ -2,7 +2,7 @@
    hopeNjoy soft. — Pure Static UI Interactions (No Backend Required)
    ========================================================================== */
 
-document.addEventListener('DOMContentLoaded', () => {
+function initSiteUI() {
   // 1. Sticky header shadow on scroll
   const header = document.querySelector('.site-header');
   if (header) {
@@ -90,45 +90,60 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 6. Home Hero Auto-Sliding Photo Showcase (Instant Ken Burns + Crossfade)
+  // 6. Home Hero Auto-Sliding Photo Showcase (Seamless Crossfade + Ken Burns)
   const heroSlider = document.getElementById('heroSlider');
   if (heroSlider) {
     const slides = heroSlider.querySelectorAll('.hero-slide');
     const dots = heroSlider.querySelectorAll('.hero-slider-dot');
-    let current = 0;
-    let timer = null;
+    if (slides.length > 1) {
+      let current = 0;
+      let timer = null;
 
-    const showSlide = (idx) => {
-      current = (idx + slides.length) % slides.length;
-      slides.forEach((s, i) => {
-        s.classList.remove('active');
-        if (i === current) {
-          // Restart Ken Burns animation cleanly on each active slide
-          void s.offsetWidth;
-          s.classList.add('active');
-        }
+      const showSlide = (idx) => {
+        const nextIdx = (idx + slides.length) % slides.length;
+        if (nextIdx === current && slides[current].classList.contains('active')) return;
+        const prevIdx = current;
+        current = nextIdx;
+
+        slides.forEach((s, i) => {
+          s.classList.remove('prev', 'active');
+          if (i === prevIdx && prevIdx !== current) {
+            s.classList.add('prev');
+          }
+        });
+
+        const nextSlide = slides[current];
+        void nextSlide.offsetWidth;
+        nextSlide.classList.add('active');
+
+        dots.forEach((d, i) => d.classList.toggle('active', i === current));
+      };
+
+      const startAuto = (delay) => {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(() => {
+          showSlide(current + 1);
+          startAuto(4000);
+        }, delay);
+      };
+
+      dots.forEach((dot, idx) => {
+        dot.addEventListener('click', () => {
+          showSlide(idx);
+          startAuto(4000);
+        });
       });
-      dots.forEach((d, i) => d.classList.toggle('active', i === current));
-    };
 
-    const startAuto = (firstDelay) => {
-      if (timer) clearTimeout(timer);
-      const delay = typeof firstDelay === 'number' ? firstDelay : 3800;
-      timer = setTimeout(() => {
-        showSlide(current + 1);
-        startAuto(3800);
-      }, delay);
-    };
-
-    dots.forEach((dot, idx) => {
-      dot.addEventListener('click', () => {
-        showSlide(idx);
-        startAuto(3800);
-      });
-    });
-
-    // Trigger immediate motion on first slide, first transition after 3.2s
-    showSlide(0);
-    startAuto(3200);
+      // Ensure first slide starts smoothly and transitions after 3.2s
+      slides[0].classList.add('active');
+      dots.forEach((d, i) => d.classList.toggle('active', i === 0));
+      startAuto(3200);
+    }
   }
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initSiteUI);
+} else {
+  initSiteUI();
+}
